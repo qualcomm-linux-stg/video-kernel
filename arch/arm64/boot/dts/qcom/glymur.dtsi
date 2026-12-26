@@ -11123,7 +11123,7 @@
 			};
 		};
 
-		aoss-2-thermal {
+		thermal_aoss_2: aoss-2-thermal {
 			thermal-sensors = <&tsens2 0>;
 
 			trips {
@@ -11135,7 +11135,7 @@
 			};
 		};
 
-		cpu-1-0-0-thermal {
+		thermal_cpu_1_0_0: cpu-1-0-0-thermal {
 			thermal-sensors = <&tsens2 1>;
 
 			trips {
@@ -11147,7 +11147,7 @@
 			};
 		};
 
-		cpu-1-0-1-thermal {
+		thermal_cpu_1_0_1: cpu-1-0-1-thermal {
 			thermal-sensors = <&tsens2 2>;
 
 			trips {
@@ -11159,7 +11159,7 @@
 			};
 		};
 
-		cpu-1-1-0-thermal {
+		thermal_cpu_1_1_0: cpu-1-1-0-thermal {
 			thermal-sensors = <&tsens2 3>;
 
 			trips {
@@ -11171,7 +11171,7 @@
 			};
 		};
 
-		cpu-1-1-1-thermal {
+		thermal_cpu_1_1_1: cpu-1-1-1-thermal {
 			thermal-sensors = <&tsens2 4>;
 
 			trips {
@@ -11183,7 +11183,7 @@
 			};
 		};
 
-		cpu-1-2-0-thermal {
+		thermal_cpu_1_2_0: cpu-1-2-0-thermal {
 			thermal-sensors = <&tsens2 5>;
 
 			trips {
@@ -11195,7 +11195,7 @@
 			};
 		};
 
-		cpu-1-2-1-thermal {
+		thermal_cpu_1_2_1: cpu-1-2-1-thermal {
 			thermal-sensors = <&tsens2 6>;
 
 			trips {
@@ -11207,7 +11207,7 @@
 			};
 		};
 
-		cpu-1-3-0-thermal {
+		thermal_cpu_1_3_0: cpu-1-3-0-thermal {
 			thermal-sensors = <&tsens2 7>;
 
 			trips {
@@ -11219,7 +11219,7 @@
 			};
 		};
 
-		cpu-1-3-1-thermal {
+		thermal_cpu_1_3_1: cpu-1-3-1-thermal {
 			thermal-sensors = <&tsens2 8>;
 
 			trips {
@@ -11231,7 +11231,7 @@
 			};
 		};
 
-		cpu-1-4-0-thermal {
+		thermal_cpu_1_4_0: cpu-1-4-0-thermal {
 			thermal-sensors = <&tsens2 9>;
 
 			trips {
@@ -11243,7 +11243,7 @@
 			};
 		};
 
-		cpu-1-4-1-thermal {
+		thermal_cpu_1_4_1: cpu-1-4-1-thermal {
 			thermal-sensors = <&tsens2 10>;
 
 			trips {
@@ -11255,7 +11255,7 @@
 			};
 		};
 
-		cpu-1-5-0-thermal {
+		thermal_cpu_1_5_0: cpu-1-5-0-thermal {
 			thermal-sensors = <&tsens2 11>;
 
 			trips {
@@ -11267,7 +11267,7 @@
 			};
 		};
 
-		cpu-1-5-1-thermal {
+		thermal_cpu_1_5_1: cpu-1-5-1-thermal {
 			thermal-sensors = <&tsens2 12>;
 
 			trips {
@@ -11279,7 +11279,7 @@
 			};
 		};
 
-		aoss-3-thermal {
+		thermal_aoss_3: aoss-3-thermal {
 			thermal-sensors = <&tsens3 0>;
 
 			trips {
@@ -11291,7 +11291,7 @@
 			};
 		};
 
-		cpullc-1-0-thermal {
+		thermal_cpullc_1_0: cpullc-1-0-thermal {
 			thermal-sensors = <&tsens3 1>;
 
 			trips {
@@ -11303,7 +11303,7 @@
 			};
 		};
 
-		cpullc-1-1-thermal {
+		thermal_cpullc_1_1: cpullc-1-1-thermal {
 			thermal-sensors = <&tsens3 2>;
 
 			trips {
@@ -11315,7 +11315,7 @@
 			};
 		};
 
-		qmx-1-0-thermal {
+		thermal_qmx_1_0: qmx-1-0-thermal {
 			thermal-sensors = <&tsens3 3>;
 
 			trips {
@@ -11327,7 +11327,7 @@
 			};
 		};
 
-		qmx-1-1-thermal {
+		thermal_qmx_1_1: qmx-1-1-thermal {
 			thermal-sensors = <&tsens3 4>;
 
 			trips {
@@ -11339,7 +11339,7 @@
 			};
 		};
 
-		qmx-1-2-thermal {
+		thermal_qmx_1_2: qmx-1-2-thermal {
 			thermal-sensors = <&tsens3 5>;
 
 			trips {
@@ -11351,7 +11351,7 @@
 			};
 		};
 
-		qmx-1-3-thermal {
+		thermal_qmx_1_3: qmx-1-3-thermal {
 			thermal-sensors = <&tsens3 6>;
 
 			trips {
@@ -11363,7 +11363,7 @@
 			};
 		};
 
-		qmx-1-4-thermal {
+		thermal_qmx_1_4: qmx-1-4-thermal {
 			thermal-sensors = <&tsens3 7>;
 
 			trips {
